@@ -1016,10 +1016,10 @@
 
         NAV_LAYER_2 {
             bindings = <
-&trans  &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &kp LA(V)  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans     &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &kp LA(V)  &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &kp LC(L)  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans     &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans     &trans     &trans    &trans  &trans  &trans
             >;
         };
     };
