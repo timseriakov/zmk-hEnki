@@ -926,7 +926,7 @@
 
         default_layer {
             bindings = <
-&none  &kp Q         &kp W            &lt_like_hmr 3 E       &kp R              &kp T                &kp Y            &kp U               &lt_like_hmr 3 I    &kp O            &kp P                 &none
+&none  &kp Q         &kp W            &lt_like_hmr 3 E       &lt_like_hmr 10 R  &kp T                &kp Y            &kp U               &lt_like_hmr 3 I    &kp O            &kp P                 &none
 &none  &hrm LCTRL A  &hrm LEFT_ALT S  &hrm LEFT_GUI D        &hrm LEFT_SHIFT F  &lt_like_hmr 4 G     &kp H            &hrm RIGHT_SHIFT J  &hrm LEFT_GUI K     &hrm LEFT_ALT L  &hrm LCTRL SEMICOLON  &none
 &none  &kp Z         &kp X            &kp C                  &kp V              &kp B                &kp N            &kp M               &kp COMMA           &kp DOT          &kp QUESTION          &none
                                       &skl LS(LA(LC(LGUI)))  &lt 1 SPACE        &tap_skl LGUI TAB    &lt 2 BACKSPACE  &lt 1 ENTER         &skl LS(LA(LCTRL))
@@ -1011,6 +1011,15 @@
 &trans  &kp N1   &kp A   &kp S  &kp D      &kp R        &kp H   &kp J   &kp K   &kp L   &kp TILDE  &trans
 &trans  &kp TAB  &trans  &kp E  &kp E      &kp F        &trans  &trans  &trans  &trans  &kp ESC    &trans
                          &kp C  &kp SPACE  &kp SPACE    &to 0   &trans  &trans
+            >;
+        };
+
+        NAV_LAYER_2 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &kp LA(V)  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans     &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans     &trans    &trans  &trans  &trans
             >;
         };
     };
